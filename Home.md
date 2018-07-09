@@ -14,6 +14,14 @@ https://codecanyon.net/item/taxi-booking-app-a-complete-clone-of-uber-with-userd
 
 https://taxovichkof.ru
 
+https://test4startup.com/
+
+https://synergyforum.ru Infoproduct
+
+https://lifehacker.ru/8-books-sales-manager/
+
+https://purecss.io/tables/
+
 https://www.ubercloneapp.com/
 
 https://www.kaggle.com/c/pkdd-15-predict-taxi-service-trajectory-i
