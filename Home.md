@@ -11,3 +11,9 @@ http://thehabitfurniture.com/
 http://www.sacramentoecofitness.com/
 
 https://codecanyon.net/item/taxi-booking-app-a-complete-clone-of-uber-with-userdriver-backend-cms-coded-with-native-android/20562988
+
+https://taxovichkof.ru
+
+https://www.ubercloneapp.com/
+
+https://www.kaggle.com/c/pkdd-15-predict-taxi-service-trajectory-i
