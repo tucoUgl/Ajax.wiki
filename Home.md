@@ -14,6 +14,8 @@ https://codecanyon.net/item/taxi-booking-app-a-complete-clone-of-uber-with-userd
 
 https://taxovichkof.ru
 
+https://www.webydo.com/blog/web-design/resources/7-fresh-css3-resources-for-clean-modern-background-designs/
+
 https://test4startup.com/
 
 https://synergyforum.ru Infoproduct
