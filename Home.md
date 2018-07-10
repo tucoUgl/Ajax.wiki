@@ -29,3 +29,5 @@ https://purecss.io/tables/
 https://www.ubercloneapp.com/
 
 https://www.kaggle.com/c/pkdd-15-predict-taxi-service-trajectory-i
+
+https://purecss.io/grids/
