@@ -24,6 +24,8 @@ https://www.webydo.com/blog/web-design/resources/7-fresh-css3-resources-for-clea
 
 https://test4startup.com/
 
+https://medium.com/@jitbit/target-blank-the-most-underestimated-vulnerability-ever-96e328301f4c
+
 https://synergyforum.ru Infoproduct
 
 https://lifehacker.ru/8-books-sales-manager/
