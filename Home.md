@@ -30,6 +30,8 @@ https://lifehacker.ru/8-books-sales-manager/
 
 https://purecss.io/tables/
 
+https://uigradients.com/#SunontheHorizon
+
 https://www.ubercloneapp.com/
 
 https://www.kaggle.com/c/pkdd-15-predict-taxi-service-trajectory-i
