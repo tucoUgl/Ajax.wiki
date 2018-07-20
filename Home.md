@@ -32,6 +32,8 @@ https://lifehacker.ru/8-books-sales-manager/
 
 https://purecss.io/tables/
 
+Velocity: http://velo-travel.com/travel/veloturizm.html
+
 https://uigradients.com/#SunontheHorizon
 
 https://www.ubercloneapp.com/
